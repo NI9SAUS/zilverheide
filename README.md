@@ -1,6 +1,6 @@
 # Zilverheide Golf
 
-Golfspel voor de telefoon. Open de pagina in Safari, tik op delen en kies "Zet op beginscherm".
+Golfspel voor telefoon en laptop. Op een laptop speel je in de browser. Op een iPhone: open de pagina in Safari, tik op delen en kies "Zet op beginscherm".
 
 Fan-spel, niet verbonden aan de genoemde merken.
 
