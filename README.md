@@ -49,7 +49,6 @@ Geluiden, ingekort en bewerkt voor dit spel ([CC BY 3.0](https://creativecommons
 - [putt](https://freesound.org/s/408260/) van 170129 · CC0
 - [Golf Ball Putt](https://freesound.org/s/119451/) van lmbubec · CC0
 - [Golf ball in hole](https://freesound.org/s/593482/) van Scottrex05 · CC0
-- [Minigolf putt, right into the hole!](https://freesound.org/s/512505/) van pfranzen · CC0
 - [bushhit](https://freesound.org/s/106113/) van j1987 · CC0
 - [Bush sound effect](https://freesound.org/s/833454/) van darceyprodanovic · CC BY 4.0
 - [Ball in water - high](https://freesound.org/s/497156/) van 16FPanskaSimonMartin · CC0
