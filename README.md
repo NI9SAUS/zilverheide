@@ -34,6 +34,8 @@ Gebruikt: three.js r128 (MIT), ez-tree (MIT, licentie in index.html) en het lett
 - [Flamingo Golf Putter](https://sketchfab.com/3d-models/3bb6dc52de404fac8dfc0f2acf4a2dcd) van Gravity Jack
 - [Patio Set](https://sketchfab.com/3d-models/37c3f6ee451f495ba183427a38a804b4) van zhixson
 
+Luchten: foto's van [Poly Haven](https://polyhaven.com/hdris/skies) (CC0), door Greg Zaal, Jarod Guest, Sergej Majboroda en Dimitrios Savva, bijgesneden en van kleur aangepast.
+
 Geluiden, ingekort en bewerkt voor dit spel ([CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [CC0](https://creativecommons.org/publicdomain/zero/1.0/)):
 
 - [Driver hitting golf ball](https://freesound.org/s/593483/) van Scottrex05 · CC0
