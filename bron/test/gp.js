@@ -1,0 +1,6 @@
+// hele hole via carrière: afslag met muis, korte putt, kaart, volgende hole, verversen en hervatten
+const {open}=require('./lib.js');(async()=>{const {b,p}=await open(200,390);const st=s=>p.waitForFunction(s=>s.includes(__zg.dbg().st),s,{timeout:40000});const load=()=>p.waitForFunction(()=>document.getElementById('load').hidden,null,{timeout:30000});
+await p.evaluate(()=>{__zg.act.newcar();__zg.act.event()});await load();await p.evaluate(()=>__zg.set({inT:99}));await st(['aim']);
+const g=await p.evaluate(()=>{const h=__zg.H;return[h.px+.7,h.pz]});await p.evaluate(g=>__zg.set({ball:g}),g);await p.waitForTimeout(800);console.log(await p.evaluate(()=>{const d=__zg.dbg();return[d.club,d.pinD,d.lieS]+''}));
+await p.evaluate(()=>__zg.strike(__zg.dbg().tickP*1.15,0,1));await p.waitForFunction(()=>!document.getElementById('sheet').hidden&&/Hole/.test(document.getElementById('sheet').innerText),null,{timeout:45000});console.log((await p.locator('#sheet').innerText()).replace(/\s+/g,' ').slice(0,420));
+await p.reload();await load();console.log((await p.locator('#sheet').innerText()).replace(/\n/g,' | '));await p.locator('#sheet button').first().click();console.log((await p.locator('#sheet').innerText()).replace(/\n/g,' | ').slice(0,300));process.exit()})()

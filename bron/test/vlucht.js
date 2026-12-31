@@ -1,0 +1,4 @@
+// beelden tijdens swing, vlucht en telling (touch)
+const {open,play}=require('./lib.js');(async()=>{const{b,p}=await open(393,852);await p.evaluate(()=>document.documentElement.classList.remove('pc'));await play(p,'1-0');await p.evaluate(()=>{document.documentElement.classList.remove('pc');__zg.wx('zon')});
+await p.mouse.move(200,430);await p.mouse.down();for(let i=1;i<=6;i++)await p.mouse.move(200,430+i*28);await p.waitForTimeout(600);await p.screenshot({path:'n_v1.png'});for(let i=1;i<=5;i++)await p.mouse.move(200,598-i*70);await p.mouse.up();
+const st=()=>p.evaluate(()=>__zg.dbg().st+' '+!document.getElementById('tel').hidden);for(let i=0;i<30;i++){const s=await st();if(s.endsWith('true')){console.log(s);break}await p.waitForTimeout(400)}await p.waitForTimeout(500);await p.screenshot({path:'n_v2.png'});await p.waitForTimeout(9000);console.log(await st());await p.screenshot({path:'n_v3.png'});process.exit()})()
