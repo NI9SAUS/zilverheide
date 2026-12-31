@@ -1,0 +1,3 @@
+// tijd.js hole [js vooraf] : laadtijd van een hole en de tijd per beeld
+const L=require('./lib');(async()=>{const T0=Date.now(),{b,p}=await L.open(390,760);console.log('open',Date.now()-T0);let t=Date.now();if(process.argv[3])await p.evaluate(process.argv[3]);await L.play(p,process.argv[2]||'0-0');await p.evaluate(()=>__zg.wx('zon'));console.log('hole',Date.now()-t);
+const m=()=>p.evaluate(()=>new Promise(r=>{let l=0,o=[];const g=()=>{const q=performance.now();if(l)o.push(q-l);l=q;if(o.length<13)requestAnimationFrame(g);else r(Math.round(o.slice(3).sort((a,b)=>a-b)[5]))};g()}));await p.waitForTimeout(1500);console.log('ms',await m(),await m());process.exit()})()
