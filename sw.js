@@ -1,5 +1,5 @@
-// Bewaart het spel op het apparaat, zodat het ook zonder internet werkt.
-const V='zilverheide-87d8c8a2',F=['./','three.min.js','archivo.woff2','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
+// Keeps the game on the device so it also works offline.
+const V='zilverheide-0bb88044',F=['./','three.min.js','archivo.woff2','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(F)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('zilverheide-')&&x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request.url).origin!==location.origin)return;
